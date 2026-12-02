@@ -43,9 +43,4 @@ The UI only displays things. It changes the game only by calling `GameState`'s o
 
 Fonts: **Jersey 10** for the logo and headings (its C and O look different), and **DotGothic16** for body text and numbers (its 5 and S look different). Both are under the SIL Open Font License; the license files are in `assets/fonts/` (report EL-1).
 
-## Things the team should decide (the report disagrees with itself)
-
-1. **Minigame reward.** UF-12 says +100 points, SF24 says +10 points, and UC-5 and the abstract say a bonus life. The current `GameState` gives **+1 life (max 3)**, and the UI and rule text match that. If it changes, update `GameStateUI.MINIGAMES` and `rules_pager.gd` too.
-2. **Round limit.** `GameState` supports a demo round limit (it was 3). The setup scene passes **0**, meaning no limit: the game ends when one player is left or the questions run out, as UC-2 describes. Change `round_limit` on the PlayerSetup scene if you want a limit.
-
 For how teammates plug in trivia and minigames, see **docs/UI_GUIDE.md**.
