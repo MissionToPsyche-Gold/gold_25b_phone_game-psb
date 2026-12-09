@@ -781,7 +781,7 @@
 	},
 	{
 		"id" : 175,
-		"difficulty" : "Psyche was launched with the SpaceX Falcon Heavy rocket. What other scientific mission will be launched with the Falcon Heavy?",
+		"difficulty" : "Easy",
 		"question" : "What shape are the solar arrays on the spacecraft?",
 		"correct answer" : 2,
 		"answers" : ["Artemis", 
@@ -890,7 +890,7 @@
 		"explanation" : "The initial checkout phase begins when mission controllers have confirmed Psyche is drawing power from its solar arrays, operating at an appropriate temperature, and engaging in two-way communication with Earth"
 	},
 	{
-		"id" : 184,
+		"id" : 185,
 		"difficulty" : "Medium",
 		"question" : "During which phase do mission controllers confirm Psyche is operating at an appropriate temperature?",
 		"correct answer" : 0,
@@ -901,7 +901,7 @@
 		"explanation" : "The initial checkout phase begins when mission controllers have confirmed Psyche is drawing power from its solar arrays, operating at an appropriate temperature, and engaging in two-way communication with Earth"
 	},
 	{
-		"id" : 185,
+		"id" : 186,
 		"difficulty" : "Medium",
 		"question" : "During which phase do mission controllers confirm Psyche is engaging in two-way communications with Earth?",
 		"correct answer" : 0,
@@ -912,7 +912,7 @@
 		"explanation" : "The initial checkout phase begins when mission controllers have confirmed Psyche is drawing power from its solar arrays, operating at an appropriate temperature, and engaging in two-way communication with Earth"
 	},
 	{
-		"id" : 186,
+		"id" : 187,
 		"difficulty" : "Medium",
 		"question" : "During which phase is the active checkout of all science instruments?",
 		"correct answer" : 0,
@@ -923,7 +923,7 @@
 		"explanation" : "Active checkout of all the science instruments starts about six weeks after launch, during the initial checkout phase"
 	},
 	{
-		"id" : 187,
+		"id" : 188,
 		"difficulty" : "Medium",
 		"question" : "During which phase does the Mars gravity assist occur?",
 		"correct answer" : 1,
@@ -934,7 +934,7 @@
 		"explanation" : "The Cruise phase includes the Mars Gravity Assist period, where Psyche will mostly turn off its thrusters and coast to Mars"
 	},
 	{
-		"id" : 188,
+		"id" : 189,
 		"difficulty" : "Medium",
 		"question" : "What determines the order that the orbits proceed?",
 		"correct answer" : 2,
@@ -945,7 +945,7 @@
 		"explanation" : "Orbits are named alphabetically by altitude, but proceed based on the changing amount of sunlight illuminating the asteroids surface during observation and the kind of science that can be done"
 	},
 	{
-		"id" : 189,
+		"id" : 190,
 		"difficulty" : "Medium",
 		"question" : "What order do the orbits proceed?",
 		"correct answer" : 3,
@@ -956,7 +956,7 @@
 		"explanation" : "The order goes Orbit A to Orbit B, which is two parts, starting with Orbit B1 then B2 to Orbit D to Orbit C then back to Orbit B2"
 	},
 	{
-		"id" : 190,
+		"id" : 191,
 		"difficulty" : "Medium",
 		"question" : "How long does Orbit A last?",
 		"correct answer" : 0,
@@ -967,7 +967,7 @@
 		"explanation" : "Orbit A is expected to last about 56 days, which is 41 orbits"
 	},
 	{
-		"id" : 191,
+		"id" : 192,
 		"difficulty" : "Medium",
 		"question" : "How long does Orbit B1 last?",
 		"correct answer" : 1,
@@ -978,7 +978,7 @@
 		"explanation" : "Orbit B1 is expected to last about 92 days, which is 190 orbits"
 	},
 	{
-		"id" : 192,
+		"id" : 193,
 		"difficulty" : "Medium",
 		"question" : "How long does Orbit B2 last?",
 		"correct answer" : 2,
@@ -989,7 +989,7 @@
 		"explanation" : "Orbit B2 is expected to last about 100 days, which is 206 orbits"
 	},
 	{
-		"id" : 193,
+		"id" : 194,
 		"difficulty" : "Medium",
 		"question" : "How long does Orbit C last?",
 		"correct answer" : 2,
@@ -1000,7 +1000,7 @@
 		"explanation" : "Orbit C is expected to last about 100 days, which is 333 orbits"
 	},
 	{
-		"id" : 194,
+		"id" : 195,
 		"difficulty" : "Medium",
 		"question" : "How long does Orbit D last?",
 		"correct answer" : 2,
@@ -1011,7 +1011,7 @@
 		"explanation" : "Orbit D is expected to last about 100 days, which is 666 orbits"
 	},
 	{
-		"id" : 192,
+		"id" : 196,
 		"difficulty" : "Medium",
 		"question" : "How many orbits does orbit A consist of?",
 		"correct answer" : 2,
@@ -1022,7 +1022,7 @@
 		"explanation" : "Orbit A consists of 41 orbits, lasting a total of 56 days"
 	},
 	{
-		"id" : 193,
+		"id" : 197,
 		"difficulty" : "Medium",
 		"question" : "How many orbits does orbit B1 consist of?",
 		"correct answer" : 1,
@@ -1033,7 +1033,7 @@
 		"explanation" : "Orbit B1 consists of 190 orbits, lasting a total of 92 days"
 	},
 	{
-		"id" : 194,
+		"id" : 198,
 		"difficulty" : "Medium",
 		"question" : "How many orbits does orbit B2 consist of?",
 		"correct answer" : 1,
@@ -1044,7 +1044,7 @@
 		"explanation" : "Orbit B2 consists of 206 orbits, lasting a total of 100 days"
 	},
 	{
-		"id" : 195,
+		"id" : 199,
 		"difficulty" : "Medium",
 		"question" : "How many orbits does orbit C consist of?",
 		"correct answer" : 2,
@@ -1055,7 +1055,7 @@
 		"explanation" : "Orbit consists of 333 orbits, lasting a total of 100 days"
 	},
 	{
-		"id" : 196,
+		"id" : 200,
 		"difficulty" : "Medium",
 		"question" : "How many orbits does orbit D consist of?",
 		"correct answer" : 3,
@@ -1066,7 +1066,7 @@
 		"explanation" : "Orbit D consists of 666 orbits, lasting a total of 100 days"
 	},
 	{
-		"id" : 197,
+		"id" : 201,
 		"difficulty" : "Medium",
 		"question" : "What is the orbit period for Orbit A?",
 		"correct answer" : 3,
@@ -1077,7 +1077,7 @@
 		"explanation" : "Orbit A has a 32.6 hour orbit period"
 	},
 	{
-		"id" : 198,
+		"id" : 202,
 		"difficulty" : "Medium",
 		"question" : "What is the orbit period for Orbit B?",
 		"correct answer" : 2,
@@ -1088,7 +1088,7 @@
 		"explanation" : "Orbit B has a 11.6 hour orbit period"
 	},
 	{
-		"id" : 199,
+		"id" : 203,
 		"difficulty" : "Medium",
 		"question" : "What is the orbit period for Orbit C?",
 		"correct answer" : 1,
@@ -1099,7 +1099,7 @@
 		"explanation" : "Orbit C has a 7.2 hour orbit period"
 	},
 	{
-		"id" : 200,
+		"id" : 204,
 		"difficulty" : "Medium",
 		"question" : "What is the orbit period for Orbit D?",
 		"correct answer" : 0,
